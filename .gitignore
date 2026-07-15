@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+assets/faiss_index/
+.venv/
+venv/
+.streamlit/secrets.toml
